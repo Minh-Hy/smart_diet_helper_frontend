@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "100771431078",
+    "project_id": "smartdiethelper",
+    "storage_bucket": "smartdiethelper.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:100771431078:android:e5212c0fe8b034730bea67",
+        "android_client_info": {
+          "package_name": "com.example.smart_diet_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDg4rYfjrHkSASP8CXgk7jBla0B50GAQRg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
